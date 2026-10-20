@@ -14,4 +14,4 @@ I create free and open source software because I believe that software should be
 Check out my public 📚[knowledge base](https://mifi.no/docs/).
 
 - [🌍 mifi.no](https://mifi.no/)
-- [LosslessCut](https://losslesscut.app/)
+- [LosslessCut.app](https://losslesscut.app/)
